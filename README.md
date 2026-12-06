@@ -1,25 +1,25 @@
 # Thrust vector control (TVC) Gimbal 
-this is a dual - axis Thrust control gimbal that helps the rocket in upward direction. the stabalisation was done by the MPU6050 which is a 6 axis gyroscope. it sends the comands to mg90s servo motors to tilt the mount in the opposite direction to balance it. 
+This is a dual - axis Thrust control gimbal that helps the rocket fly stay in an upward direction. the stabalisation was done by the MPU6050 which is a 6 axis gyroscope. it sends the commands to mg90s servo motors to tilt the mount in the opposite direction to balance it. 
 
-## why i made it 
-I had always intrest in the rockets and so the main thing that attracted me actually a F22 Raptor jet that how it uses thrust vector control to fly very low and fly very efficiently and i found it cool then i thought to make this. 
+## Why i made it 
+I had always interest in the rockets and so the main thing that attracted me actually a F22 Raptor jet that how it uses thrust vector control to fly very low and fly very efficiently and i found it cool then i thought to make this. 
 
 ## Demo- 
-** will add a youtube video link and drive link**
+**I Will add a youtube video link and drive link**
 
 ## features 
-- dual axis stablisation 
-- exploded design (easy to understand)
-- easy to make 
+- Dual axis stablisation 
+- Exploded design (easy to understand)
+- Easy to make 
 
 ## Tech Stack & Hardware - Recommended 
 ### schematic / Target Design 
-- **Microcontrolller** ESP32 DevKit V1 or Arduino uno 
+- **Microcontroller** ESP32 DevKit V1 or Arduino uno 
 - **Sensors & Actuator:** MPU6050 (6-axis IMU), 2x MG90S servo 
-- **Power:** 2S 7.4 Lipo Battery, LM2596 Buck converter 
+- **Power:** 2S 7.4v Lipo Battery, LM2596 Buck converter 
 
 ## Physical Prototype (IRL Build)
-*IMP NOTE - Because i had limited resources such as components available during the time, i builded the physical prototype using an Arduino uno and a normal laptop battery. 
+*IMP NOTE - Because i had limited resources such as components available during the time, i built the physical prototype using an Arduino uno and a normal laptop battery*. 
  - **Microcontroller:** Arduino Uno 
  - **Sensors & Actuators** MPU6050 (6-axis IMU), 2x MG90S Servos 
  - **Power:** Laptop Battery 
@@ -34,14 +34,14 @@ Full parts list with quantities and links is in [`BOM.csv`](./BOM.csv).
 | Component | Pin  | ESP 32 PIN | 
 |:---|:---|:---|
 |MPU6050 | SDA / SCL | `GPIO 21` / `GPIO 22` |
-| Servo X (Pitch) | Signal | `[GPIO XX]` |
-| Servo Y (Roll) | Signal | `[GPIO XX]` |
-|Power (LM2596) | 5V Out / GND |`VIN` / `GND` (shared with servos |
+| Servo X (Pitch) | Signal | `[GPIO 07]` |
+| Servo Y (Roll) | Signal | `[GPIO 08]` |
+|Power (LM2596) | 5V Out / GND |`VIN` / `GND` (shared with servos) |
 
 ### Flashing the Firmware
 1. Clone this repository: 
 ```sh
-git clone [https://github.com/tanmaymicrosoft2010-hash/Thrustvectorcontrol-1.git](https://github.com/tanmaymicrosoft2010-hash/Thrustvectorcontrol-1.git)
+git clone https://github.com/tanmaymicrosoft2010-hash/Thrustvectorcontrol-1.git
 cd Thrustvectorcontrol-1
 ```
 2. Open `firmware/[your-file-name.ino]` in Arduino IDE. 
@@ -49,11 +49,11 @@ cd Thrustvectorcontrol-1
 4. Select `ESP32 Dev Module`or the microcontroller you used , pick your COM port, and click **Upload**. 
 
 ## How it works 
-The MPU6050 Continuosly sends pitch and roll data to the ESP32 over I2C. The ESP32 compares the current angle to `0°` (upright) and runs a PID calculation to figure out how much correction is needed. 
+The MPU6050 continuously sends pitch and roll data to the ESP32 over I2C. The ESP32 compares the current angle to `0°` (upright) and runs a PID calculation to figure out how much correction is needed. 
 
 ## What I learned 
-every thing that i made this time i learned like the algoritham that dual axis gimbal - thrust vector controlled uses, the co relation of the x and y axis and etc. 
+every thing that i made this time i learned like the algorithm that dual axis gimbal - thrust vector controlled uses, the correlation of the x and y axis and etc. 
 
 ## credits 
 - `ESP32Servo` and `Adafruit MPU6050` Library maintainers.
-- [gemini.google.com - research] 
+- [Gemini](https://gemini.google.com) - research
