@@ -1,5 +1,7 @@
 # Thrust vector control (TVC) Gimbal 
-This is a dual - axis Thrust control gimbal that helps the rocket fly stay in an upward direction. the stabalisation was done by the MPU6050 which is a 6 axis gyroscope. it sends the commands to mg90s servo motors to tilt the mount in the opposite direction to balance it. 
+This is a dual - axis Thrust control gimbal that helps the rocket fly stay in an upward direction. the stabalisation was done by the MPU6050 which is a 6 axis gyroscope. it sends the commands to mg90s servo motors to tilt the mount in the opposite direction to balance it.
+### CAD Assembly
+![TVC CAD Assembly](./photos/Cad.png) 
 
 ## Why i made it 
 I had always interest in the rockets and so the main thing that attracted me actually a F22 Raptor jet that how it uses thrust vector control to fly very low and fly very efficiently and i found it cool then i thought to make this. 
