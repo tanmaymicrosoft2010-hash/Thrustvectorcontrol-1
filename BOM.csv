@@ -1,7 +1,7 @@
 Component,Quantity,Purpose,Est. Cost (INR),Link
-ESP32 DevKit V1,1,Main microcontroller (PID & I2C),400,https://amzn.in/d/05yvL0FT
-MPU6050(6 axis IMU),1,Pitch & roll angle sensing,150,https://amzn.in/d/085zQ5QM
-MG90S Micro Servo,2,Dual-axis gimbal actuation (X & Y),360,https://amzn.in/d/0hqFST4n
-LM2596 Buck Converter,1,Steps down 7.4v to 5v for servos & MCU,120,https://amzn.in/d/02tWmFAg
-2S 7.4V Lipo Battery,1,Main power supply,650,https://amzn.in/d/0a0GGuJo
-Jumper Wires (M-M / M-F),1 set,Power & signal wiring,80,https://amzn.in/d/03jkV15s
+ESP32 DevKit V1,1,Main microcontroller (PID & I2C),559,https://amzn.in/d/05yvL0FT
+MPU6050(6 axis IMU),1,Pitch & roll angle sensing,250,https://amzn.in/d/085zQ5QM
+MG90S Micro Servo,2,Dual-axis gimbal actuation (X & Y),460,https://amzn.in/d/0hqFST4n
+LM2596 Buck Converter,1,Steps down 7.4v to 5v for servos & MCU,129,https://amzn.in/d/02tWmFAg
+2S 7.4V Lipo Battery,1,Main power supply,579,https://amzn.in/d/0a0GGuJo
+Jumper Wires (M-M / M-F),1 set,Power & signal wiring,245,https://amzn.in/d/03jkV15s
