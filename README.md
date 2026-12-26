@@ -18,13 +18,7 @@ I haven't built the physical prototype yet because I currently don't have all th
 ### schematic / Target Design 
 - **Microcontroller** ESP32 DevKit V1 or Arduino uno 
 - **Sensors & Actuator:** MPU6050 (6-axis IMU), 2x MG90S servo 
-- **Power:** 2S 7.4v Lipo Battery, LM2596 Buck converter 
-
-## Physical Prototype (IRL Build)
-*IMP NOTE - Because i had limited resources such as components available during the time, i built the physical prototype using an Arduino uno and a normal laptop battery*. 
- - **Microcontroller:** Arduino Uno 
- - **Sensors & Actuators** MPU6050 (6-axis IMU), 2x MG90S Servos 
- - **Power:** Laptop Battery 
+- **Power:** 2S 7.4v Lipo Battery, LM2596 Buck converter  
 
 ## Software & Tools:
  Arduino ide, EasyEDA PRO, ONshape, `ESP32Servo`, `Adafruit_MPU6050`
