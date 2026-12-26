@@ -31,8 +31,8 @@ Full parts list with quantities and links is in [`BOM.csv`](./BOM.csv).
 | Component | Pin  | ESP 32 PIN | 
 |:---|:---|:---|
 |MPU6050 | SDA / SCL | `GPIO 21` / `GPIO 22` |
-| Servo X (Pitch) | Signal | `GPIO 07` |
-| Servo Y (Roll) | Signal | `GPIO 08` |
+| Servo X (Pitch) | Signal | `GPIO 17` |
+| Servo Y (Roll) | Signal | `GPIO 18` |
 |Power (LM2596) | 5V Out / GND |`VIN` / `GND` (shared with servos) |
 
 ### Flashing the Firmware
