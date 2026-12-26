@@ -7,7 +7,7 @@ This is a dual - axis Thrust control gimbal that helps the rocket fly stay in an
 I had always interest in the rockets and so the main thing that attracted me actually a F22 Raptor jet that how it uses thrust vector control to fly very low and fly very efficiently and i found it cool then i thought to make this. 
 
 ## Demo- 
-**I Will add a youtube video link and drive link**
+I haven't built the physical prototype yet because I currently don't have all the required components or access to a 3D printer for the gimbal body. For now, the full CAD assembly (`.stl` and `.step`), schematics, BOM, and firmware are complete and ready in this repo. I plan to build and test the IRL version once I get the parts and prints.
 
 ## features 
 - Dual axis stablisation 
