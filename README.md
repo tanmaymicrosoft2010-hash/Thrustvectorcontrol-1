@@ -41,7 +41,7 @@ Full parts list with quantities and links is in [`BOM.csv`](./BOM.csv).
 git clone https://github.com/tanmaymicrosoft2010-hash/Thrustvectorcontrol-1.git
 cd Thrustvectorcontrol-1
 ```
-2. Open `firmware/[your-file-name.ino]` in Arduino IDE. 
+2. Open `firmware.ino` in Arduino IDE. 
 3. Install the required libraries (`ESP32Servo` and `Adafruit MPU6050`) from the Library Manager.
 4. Select `ESP32 Dev Module`or the microcontroller you used , pick your COM port, and click **Upload**. 
 
